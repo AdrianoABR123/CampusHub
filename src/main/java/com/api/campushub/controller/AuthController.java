@@ -4,10 +4,10 @@ package com.api.campushub.controller;
 import com.api.campushub.controller.dtos.AlunoDTO;
 import com.api.campushub.controller.dtos.LoginDTO;
 import com.api.campushub.service.AlunoService;
-import jakarta.persistence.Access;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -56,5 +56,20 @@ public class AuthController
         json.put("status", "falha");
 
         return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(json);
+    }
+
+    @GetMapping("/me")
+    public ResponseEntity<?> me()
+    {
+        try {
+            String login = com.api.campushub.config.security.JwtUtils.getAuthorizedId();
+            AlunoDTO aluno = this.service.readAluno(login);
+            if (aluno != null) {
+                return ResponseEntity.ok(aluno);
+            }
+        } catch (Exception e) {
+            return ResponseEntity.status(HttpStatus.UNAUTHORIZED).build();
+        }
+        return ResponseEntity.status(HttpStatus.NOT_FOUND).build();
     }
 }
