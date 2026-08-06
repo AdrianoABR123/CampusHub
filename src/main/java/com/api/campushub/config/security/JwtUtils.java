@@ -12,14 +12,14 @@ import java.util.Objects;
 public class JwtUtils
 {
 
-    private static final SecretKey KEY = Jwts.SIG.HS256.key().build();
+    private static  final SecretKey KEY = Jwts.SIG.HS256.key().build();
 
     public static String generateToken(String login)
     {
         return Jwts.builder()
                 .subject(login)
                 .issuedAt(new Date())
-                .expiration(new Date(System.currentTimeMillis() + 1800000))
+                .expiration(new Date(System.currentTimeMillis()+ 18000000))
                 .signWith(KEY)
                 .compact();
     }
