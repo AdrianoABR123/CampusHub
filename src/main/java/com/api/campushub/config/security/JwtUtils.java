@@ -3,7 +3,6 @@ package com.api.campushub.config.security;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
-import io.jsonwebtoken.security.Keys;
 import org.springframework.security.core.context.SecurityContextHolder;
 
 import javax.crypto.SecretKey;
@@ -13,14 +12,14 @@ import java.util.Objects;
 public class JwtUtils
 {
 
-    private static final SecretKey KEY = Keys.secretKeyFor(io.jsonwebtoken.SignatureAlgorithm.HS256);
+    private static  final SecretKey KEY = Jwts.SIG.HS256.key().build();
 
     public static String generateToken(String login)
     {
         return Jwts.builder()
-                .setSubject(login)
-                .setIssuedAt(new Date())
-                .setExpiration(new Date(System.currentTimeMillis() + 1800000))
+                .subject(login)
+                .issuedAt(new Date())
+                .expiration(new Date(System.currentTimeMillis()+ 18000000))
                 .signWith(KEY)
                 .compact();
     }
@@ -28,10 +27,10 @@ public class JwtUtils
     public static Claims extractClaims(String token)
     {
         return Jwts.parser()
-                .setSigningKey(KEY)
+                .verifyWith(KEY)
                 .build()
-                .parseClaimsJws(token)
-                .getBody();
+                .parseSignedClaims(token)
+                .getPayload();
     }
 
     public static String getAuthorizedId() throws NullPointerException

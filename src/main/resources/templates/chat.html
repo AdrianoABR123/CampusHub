@@ -17,17 +17,17 @@
             <!-- Sidebar: Lista de Chats / Períodos -->
             <div class="col-12 col-md-4 col-lg-3 sidebar-chat d-flex flex-column border-end bg-white">
                 <!-- User Profile Header -->
-                <div class="p-3 border-bottom bg-primary text-white d-flex align-items-center justify-content-between">
+                <div class="p-3 border-bottom bg-white text-dark d-flex align-items-center justify-content-between sidebar-header">
                     <div class="d-flex align-items-center">
-                        <div class="avatar-circle bg-white text-primary fw-bold me-2" id="userAvatar">
+                        <div class="avatar-circle fw-bold me-2" id="userAvatar">
                             CH
                         </div>
                         <div>
                             <div class="fw-bold lh-1" id="userName">Carregando...</div>
-                            <small class="text-white-50" id="userLogin">@aluno</small>
+                            <small class="text-muted" id="userLogin">@aluno</small>
                         </div>
                     </div>
-                    <button id="btnLogout" class="btn btn-sm btn-outline-light rounded-circle ms-2" title="Sair do Chat">
+                    <button id="btnLogout" class="btn btn-sm btn-outline-secondary rounded-circle ms-2" title="Sair do Chat">
                         <i class="bi bi-box-arrow-right"></i>
                     </button>
                 </div>
@@ -41,68 +41,68 @@
                 <div class="flex-grow-1 overflow-auto list-group list-group-flush" id="topicList">
                     <button type="button" class="list-group-item list-group-item-action active p-3 d-flex align-items-center justify-content-between topic-item" data-topic="topico1" data-name="1º Período">
                         <div class="d-flex align-items-center">
-                            <div class="topic-icon bg-primary text-white rounded-circle me-3">1</div>
+                            <div class="topic-icon rounded-circle me-3">1</div>
                             <div>
                                 <h6 class="mb-0 fw-bold">Primeiro Período</h6>
                                 <small class="text-muted">Chat da turma do 1º período</small>
                             </div>
                         </div>
-                        <span class="badge bg-primary rounded-pill d-none" id="badge-topico1">0</span>
+                        <span class="badge rounded-pill d-none" id="badge-topico1">0</span>
                     </button>
 
                     <button type="button" class="list-group-item list-group-item-action p-3 d-flex align-items-center justify-content-between topic-item" data-topic="topico2" data-name="2º Período">
                         <div class="d-flex align-items-center">
-                            <div class="topic-icon bg-success text-white rounded-circle me-3">2</div>
+                            <div class="topic-icon rounded-circle me-3">2</div>
                             <div>
                                 <h6 class="mb-0 fw-bold">Segundo Período</h6>
                                 <small class="text-muted">Chat da turma do 2º período</small>
                             </div>
                         </div>
-                        <span class="badge bg-primary rounded-pill d-none" id="badge-topico2">0</span>
+                        <span class="badge rounded-pill d-none" id="badge-topico2">0</span>
                     </button>
 
                     <button type="button" class="list-group-item list-group-item-action p-3 d-flex align-items-center justify-content-between topic-item" data-topic="topico3" data-name="3º Período">
                         <div class="d-flex align-items-center">
-                            <div class="topic-icon bg-info text-white rounded-circle me-3">3</div>
+                            <div class="topic-icon rounded-circle me-3">3</div>
                             <div>
                                 <h6 class="mb-0 fw-bold">Terceiro Período</h6>
                                 <small class="text-muted">Chat da turma do 3º período</small>
                             </div>
                         </div>
-                        <span class="badge bg-primary rounded-pill d-none" id="badge-topico3">0</span>
+                        <span class="badge rounded-pill d-none" id="badge-topico3">0</span>
                     </button>
 
                     <button type="button" class="list-group-item list-group-item-action p-3 d-flex align-items-center justify-content-between topic-item" data-topic="topico4" data-name="4º Período">
                         <div class="d-flex align-items-center">
-                            <div class="topic-icon bg-warning text-dark rounded-circle me-3">4</div>
+                            <div class="topic-icon rounded-circle me-3">4</div>
                             <div>
                                 <h6 class="mb-0 fw-bold">Quarto Período</h6>
                                 <small class="text-muted">Chat da turma do 4º período</small>
                             </div>
                         </div>
-                        <span class="badge bg-primary rounded-pill d-none" id="badge-topico4">0</span>
+                        <span class="badge rounded-pill d-none" id="badge-topico4">0</span>
                     </button>
 
                     <button type="button" class="list-group-item list-group-item-action p-3 d-flex align-items-center justify-content-between topic-item" data-topic="topico5" data-name="5º Período">
                         <div class="d-flex align-items-center">
-                            <div class="topic-icon bg-danger text-white rounded-circle me-3">5</div>
+                            <div class="topic-icon rounded-circle me-3">5</div>
                             <div>
                                 <h6 class="mb-0 fw-bold">Quinto Período</h6>
                                 <small class="text-muted">Chat da turma do 5º período</small>
                             </div>
                         </div>
-                        <span class="badge bg-primary rounded-pill d-none" id="badge-topico5">0</span>
+                        <span class="badge rounded-pill d-none" id="badge-topico5">0</span>
                     </button>
 
                     <button type="button" class="list-group-item list-group-item-action p-3 d-flex align-items-center justify-content-between topic-item" data-topic="topico6" data-name="6º Período">
                         <div class="d-flex align-items-center">
-                            <div class="topic-icon bg-dark text-white rounded-circle me-3">6</div>
+                            <div class="topic-icon rounded-circle me-3">6</div>
                             <div>
                                 <h6 class="mb-0 fw-bold">Sexto Período</h6>
                                 <small class="text-muted">Chat da turma do 6º período</small>
                             </div>
                         </div>
-                        <span class="badge bg-primary rounded-pill d-none" id="badge-topico6">0</span>
+                        <span class="badge rounded-pill d-none" id="badge-topico6">0</span>
                     </button>
                 </div>
             </div>
@@ -112,7 +112,7 @@
                 <!-- Chat Window Header -->
                 <div class="p-3 bg-white border-bottom shadow-sm d-flex align-items-center justify-content-between">
                     <div class="d-flex align-items-center">
-                        <span class="status-indicator bg-success me-2" id="statusDot"></span>
+                        <span class="status-indicator me-2" id="statusDot"></span>
                         <div>
                             <h5 class="mb-0 fw-bold" id="currentTopicTitle">Primeiro Período</h5>
                             <small class="text-muted" id="connectionStatus">Conectando ao chat...</small>
@@ -123,7 +123,7 @@
                 <!-- Feed de Mensagens -->
                 <div class="flex-grow-1 p-3 p-md-4 overflow-auto" id="messagesFeed">
                     <div class="text-center text-muted my-4" id="welcomeMessage">
-                        <i class="bi bi-chat-dots display-1 text-primary opacity-50 mb-2"></i>
+                        <i class="bi bi-chat-dots display-1 text-accent opacity-50 mb-2"></i>
                         <p class="lead fw-normal">Bem-vindo ao Chat do <span id="welcomeTopic">Primeiro Período</span>!</p>
                         <small>Envie uma mensagem para começar a conversar com seus colegas.</small>
                     </div>

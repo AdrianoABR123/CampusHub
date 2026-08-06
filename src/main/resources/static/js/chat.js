@@ -19,11 +19,6 @@ document.addEventListener("DOMContentLoaded", function () {
     let currentSubscription = null;
     let currentUserFullName = "Aluno";
 
-    if (!token) {
-        window.location.href = "/login";
-        return;
-    }
-
     function getStompClass() {
         return window.Stomp || window.StompJs?.Stomp || window.StompJs;
     }
